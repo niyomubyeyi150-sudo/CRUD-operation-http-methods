@@ -1,1 +1,1 @@
-const student = await
+const student = await fetch("https://jsonplaceholder.typicode.com/posts/1");
